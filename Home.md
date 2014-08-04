@@ -1,3 +1,3 @@
-**THIS IS A DRAFT**
+## Contents
 
-Welcome to the elements wiki!
+* [[Permissions]]
