@@ -15,6 +15,10 @@ If a license is defined by a URI (as are CC licenses), the instance document mus
 
 A good example:  [PeerJ permissions](https://github.com/JATS4R/elements/blob/gh-pages/permissions.md#peerj)
 
+If the license does not have a canonical, persistent, published URI that identifies it, then the \<license>
+element *should not have* an @xlink:href attribute.  Links to human-readable license documents should *only*
+appear within the \<license-p> elements.
+
 ### Multiple licenses for different components
 
 See the [Open Book Publisher's example](https://github.com/JATS4R/elements/blob/gh-pages/permissions.md#open-book-publishers) and issue #5.
