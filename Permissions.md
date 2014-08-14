@@ -21,4 +21,4 @@ appear within the \<license-p> elements.
 
 ### Multiple licenses for different components
 
-See the [Open Book Publisher's example](https://github.com/JATS4R/elements/blob/gh-pages/permissions.md#open-book-publishers) and issue #5.
+See the [Open Book Publisher's example](https://github.com/JATS4R/elements/blob/master/permissions.md#open-book-publishers) and issue #5.
