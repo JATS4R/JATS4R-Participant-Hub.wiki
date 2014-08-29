@@ -4,18 +4,38 @@ The status of this page is: pre-alpha (?)
 
 ## See also
 
-* [Permissions tagged examples](https://github.com/JATS4R/elements/blob/gh-pages/permissions.md)
+* [Permissions tagged examples](https://github.com/JATS4R/elements/blob/master/permissions.md)
 * [Issues - permissions label](https://github.com/JATS4R/elements/labels/permissions)
 
 ## Recommendations
 
-[This is still up for discussion -- see issue #2]
-
 If a license is defined by a URI (as are CC licenses), the instance document must put this URI into the @xlink:href on the \<license> element within \<permissions>. This should be the sole place that a machine (or anyone) should need to look for the license URI.
 
 If the license does not have a canonical, persistent, published URI that identifies it, then the \<license>
-element *should not have* an @xlink:href attribute.  Links to human-readable license documents should *only*
+element *must not have* an @xlink:href attribute.  Links to human-readable license documents should *only*
 appear within the \<license-p> elements.
+
+Furthermore, the only licenses URIs that are recognized are those published by Creative Commons.
+
+The \<license-p> element is intended to be human-readable documentation, and any content is allowed, including, for example, \<ext-link> elements with URIs.  Such URIs within the \<license-p> element will be ignored. (Of course, it is incumbent on the content producer to ensure that the human-readable version of the license statement is in concordance with the (machine-readable) license URI.)
+
+
+
+```xml
+<permissions>
+  <copyright-statement>© 2014 Surname et al.</copyright-statement>
+  <copyright-year>2014</copyright-year>
+  <copyright-holder>Surname et al.</copyright-holder>
+  <license license-type="open-access" xlink:href="http://creativecommons.org/licenses/by/4.0/">
+    <license-p>This is an open access article distributed under the terms of the <ext-link
+        ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">Creative
+        Commons Attribution License</ext-link>, which permits unrestricted use, distribution,
+      reproduction and adaptation in any medium and for any purpose provided that it is properly
+      attributed. For attribution, the original author(s), title, publication source (PeerJ) and
+      either DOI or URL of the article must be cited.</license-p>
+  </license>
+</permissions>
+```
 
 ### Multiple licenses for different components
 
