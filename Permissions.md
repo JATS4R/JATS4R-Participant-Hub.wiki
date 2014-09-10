@@ -1,6 +1,6 @@
-## Status
+``## Status
 
-The status of this page is: pre-alpha (?)
+The status of this page is: draft recommendation.
 
 ## See also
 
