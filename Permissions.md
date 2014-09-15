@@ -15,7 +15,7 @@ If the license does not have a canonical, persistent, published URI that identif
 element *must not have* an @xlink:href attribute.  Links to human-readable license documents should *only*
 appear within the \<license-p> elements.
 
-Furthermore, the only licenses URIs that are recognized are those published by Creative Commons.
+Currently, the only licenses URIs that meet these requirements are those published by Creative Commons.
 
 The \<license-p> element is intended to be human-readable documentation, and any content is allowed, including, for example, \<ext-link> elements with URIs.  Such URIs within the \<license-p> element will be ignored. (Of course, it is incumbent on the content producer to ensure that the human-readable version of the license statement is in concordance with the (machine-readable) license URI.)
 
