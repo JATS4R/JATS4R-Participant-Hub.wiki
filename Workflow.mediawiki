@@ -3,7 +3,9 @@ Our workflow will be to iterate through a list of areas in [http://www.niso.org/
 For each element, we will 
 * review existing practices,
 * agree on best practice, 
-* issue [[Draft recommendations|draft recommendations]],
+* issue [[Draft recommendations|draft recommendations]], 
+* invite community feedback,
+* issue formal recommendations,
 * implement tools to help publishers identify whether their XML is compliant, 
 * disseminate best practice tagging guidelines, 
 * publish reports on compliance - where it can be determined. 
