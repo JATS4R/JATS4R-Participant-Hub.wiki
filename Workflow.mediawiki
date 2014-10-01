@@ -1,0 +1,11 @@
+Our workflow will be to iterate through a list of areas in [http://www.niso.org/apps/group_public/document.php?document_id=10591 JATS standard], the [http://jats.nlm.nih.gov/ JATS documentation] and the [http://www.ncbi.nlm.nih.gov/pmc/pmcdoc/tagging-guidelines/article/style.html PubMed Central Tagging Guidelines] where we can improve tagging standards and practice.
+
+For each element, we will 
+* review existing practices,
+* agree on best practice, 
+* issue [[Draft recommendations|draft recommendations]],
+* implement tools to help publishers identify whether their XML is compliant, 
+* disseminate best practice tagging guidelines, 
+* publish reports on compliance - where it can be determined. 
+
+We are currently assembling our initial set of areas that we want to focus on, and we will publish those here. 
