@@ -1,4 +1,4 @@
-``## Status
+## Status
 
 The status of this page is: draft recommendation.
 
@@ -9,13 +9,13 @@ The status of this page is: draft recommendation.
 
 ## Recommendations
 
-If a license is defined by a URI (as are CC licenses), the instance document must put this URI into the @xlink:href on the \<license> element within \<permissions>. This should be the sole place that a machine (or anyone) should need to look for the license URI.
+If a license is defined by a URI (as are Creative Commons licenses), the instance document must put this URI into the @xlink:href on the \<license> element within \<permissions>. This should be the sole place that a machine (or anyone) should need to look for the license URI.
 
 If the license does not have a canonical, persistent, published URI that identifies it, then the \<license>
 element *must not have* an @xlink:href attribute.  Links to human-readable license documents should *only*
 appear within the \<license-p> elements.
 
-Currently, the only licenses URIs that meet these requirements are those published by Creative Commons.
+Currently, the only license URIs that meet these requirements are those published by Creative Commons.
 
 The \<license-p> element is intended to be human-readable documentation, and any content is allowed, including, for example, \<ext-link> elements with URIs.  Such URIs within the \<license-p> element will be ignored. (Of course, it is incumbent on the content producer to ensure that the human-readable version of the license statement is in concordance with the (machine-readable) license URI.)
 
