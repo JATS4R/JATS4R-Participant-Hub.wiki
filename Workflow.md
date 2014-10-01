@@ -6,4 +6,4 @@ For each element, we will
 * disseminate best practice tagging gudelines, 
 * publish reports on compliance - where it can be determined. 
 
-We are currently assembling our inital set of areas that we want to focus on, and we will publish those here. 
+We are currently assembling our initial set of areas that we want to focus on, and we will publish those here. 
