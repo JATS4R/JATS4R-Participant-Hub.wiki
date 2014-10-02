@@ -9,9 +9,9 @@ The status of this page is: draft recommendation.
 
 ## Recommendations
 
-# All math expressions should be tagged in an <inline-formula> element (for expressions within the flow of text) or a <disp-formula> element (for display equations).
-# There should only be one expression tagged in any  <inline-formula> or <disp-formula>.
-# All math should be supplied as markup---either as <tex-math>, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">. 
-# Images pf the math may be supplied along with the markup, but they should be included in an <alternatives> element within <inline-formula> or <disp-formula>. (see [JATS documentation - <alternatives>](http://jats.nlm.nih.gov/archiving/tag-library/1.1d1/?elem=alternatives)
+1. All math expressions should be tagged in an &lt;inline-formula> element (for expressions within the flow of text) or a &lt;disp-formula> element (for display equations).
+2. There should only be one expression tagged in any  &lt;inline-formula> or &lt;disp-formula>.
+3. All math should be supplied as markup---either as &lt;tex-math>, &lt;mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">. 
+4. Images pf the math may be supplied along with the markup, but they should be included in an <alternatives> element within &lt;inline-formula> or &lt;disp-formula>. (see [JATS documentation - &lt;alternatives>](http://jats.nlm.nih.gov/archiving/tag-library/1.1d1/?elem=alternatives)
 
 
