@@ -7,17 +7,30 @@ The status of this page is: draft recommendation.
 * [Permissions tagged examples](https://github.com/JATS4R/elements/blob/master/permissions.md)
 * [Issues - permissions label](https://github.com/JATS4R/elements/labels/permissions)
 
+## Context
+
+The \<permissions> element should be present within the \<article-meta> section of the \<front> matter. It is the container for all of the article's copyright and licensing information and can contain the following repeatable elements in this order:
+
+\<copyright-statement>
+\<copyright-year>
+\<copyright-holder>
+\<license>
+
+Within \<license> is the \<license-p> element, which contains the human readable license statement.
+
 ## Recommendations
 
-If a license is defined by a URI (as are Creative Commons licenses), the instance document must put this URI into the @xlink:href on the \<license> element within \<permissions>. This should be the sole place that a machine (or anyone) should need to look for the license URI.
+If a license is defined by a URI (as are Creative Commons licenses), this URI must be put in the @xlink:href attribute of the \<license> element within \<permissions>. This should be the sole place that a machine (or anyone) should need to look for the license URI.
 
-If the license does not have a canonical, persistent, published URI that identifies it, then the \<license>
+If the license does not have a canonical, persistent, published URI that identifies it then the \<license>
 element *must not have* an @xlink:href attribute.  Links to human-readable license documents should *only*
 appear within the \<license-p> elements.
 
+The attribute @license-type for \<license> is not machine readable and therefore should not be used. License type information should be derived instead from the URI given in the @xlink:href attribute.
+
 Currently, the only license URIs that meet these requirements are those published by Creative Commons.
 
-The \<license-p> element is intended to be human-readable documentation, and any content is allowed, including, for example, \<ext-link> elements with URIs.  Such URIs within the \<license-p> element will be ignored. (Of course, it is incumbent on the content producer to ensure that the human-readable version of the license statement is in concordance with the (machine-readable) license URI.)
+The \<license-p> element is intended to be human-readable documentation, and any content is allowed, including, for example, \<ext-link> elements with URIs.  Such URIs within the \<license-p> element will be ignored. (It is the responsibility of the content producer to ensure that the human-readable version of the license statement matches the (machine-readable) license URI.)
 
 
 
