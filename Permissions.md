@@ -11,14 +11,18 @@ The status of this page is: draft recommendation.
 
 The \<permissions> element should be present within the \<article-meta> section of the \<front> matter. It is the container for all of the article's copyright and licensing information and can contain the following repeatable elements in this order:
 
-\<copyright-statement>
-\<copyright-year>
-\<copyright-holder>
-\<license>
+* \<copyright-statement>
+* \<copyright-year>
+* \<copyright-holder>
+* \<license>
 
 Within \<license> is the \<license-p> element, which contains the human readable license statement.
 
 ## Recommendations
+
+Per the JATS documentation, the content of the [\<copyright-statement>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-copyright-statement) is intend for display; i.e. human consumption.  Therefore, the contents of this element aren't addressed by these recommendations.
+
+The [\<copyright-year>]() and [\<copyright-holder>]() elements, on the other hand, are intended for machine-readability.  Therefore, when there is a copyright (i.e. the article is not in the public domain) we recommend that both of these elements be used.  The contents of the \<copyright-year> element should be the full four-digit year, with no whitespace.  The \<copyright-holder> element should identify the person or institution that holds the copyright. As yet, we have no recommendations regarding the manner in which that person or institution is identified (i.e. no recommendations for using any particular authority).
 
 If a license is defined by a URI (as are Creative Commons licenses), this URI must be put in the @xlink:href attribute of the \<license> element within \<permissions>. This should be the sole place that a machine (or anyone) should need to look for the license URI.
 
