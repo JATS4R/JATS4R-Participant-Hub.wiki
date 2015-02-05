@@ -14,6 +14,6 @@ The status of this page is: draft recommendation.
 3. All math should be supplied as markup&#x2015;either as &lt;tex-math>, &lt;mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">, or plain JATS markup. 
 4. Images of the math may be supplied along with the markup, but they should be included in an <alternatives> element within &lt;inline-formula> or &lt;disp-formula>. (see [JATS documentation - &lt;alternatives>](http://jats.nlm.nih.gov/archiving/tag-library/1.1d1/?elem=alternatives)
 5. Standardize insertion of TeX math. Each publisher wants it differently. Here are 3 examples: 
-> <tex-math><![CDATA[...]]></tex-math>, <tex-math><![CDATA[$$...$$]]></tex-math>, <tex-math><?CDATA...?></tex-math>. Best to have an agreed form so that browsers can render the TeX natively.
+ <tex-math><![CDATA[...]]></tex-math>, <tex-math><![CDATA[$$...$$]]></tex-math>, <tex-math><?CDATA...?></tex-math>. Best to have an agreed form so that browsers can render the TeX natively.
 6. Add element to capture TeX definitions used by author, e.g. 
 
