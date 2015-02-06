@@ -23,15 +23,15 @@ The status of this page is: draft recommendation.
 
 6. Add element to capture TeX definitions used by author, e.g. 
 
-`<tex-defs>`
+    `<tex-defs>`
 
-`\def\rmi{{\rm i}}`
+    `\def\rmi{{\rm i}}`
 
-`...`
+    `...`
 
-`\def\rme{{\rm e}}`
+    `\def\rme{{\rm e}}`
 
-`</tex-defs>`
+    `</tex-defs>`
 
-The element would go at the start of  "article-meta", so that even the title can include author macros.
+    The element would go at the start of  "article-meta", so that even the title can include author macros.
 
