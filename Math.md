@@ -22,6 +22,7 @@ The status of this page is: draft recommendation.
 `<tex-math><?CDATA...?></tex-math>`
 
  Best to have an agreed form so that browsers can render the TeX natively.
+
 6. Add element to capture TeX definitions used by author, e.g. 
 
 `<tex-defs>`
