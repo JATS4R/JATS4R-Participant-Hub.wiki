@@ -16,9 +16,7 @@ The status of this page is: draft recommendation.
 5. Standardize insertion of TeX math. Each publisher wants it differently. Here are 3 examples: 
 
     `<tex-math><![CDATA[...]]></tex-math>`
-
     `<tex-math><![CDATA[$$...$$]]></tex-math>`
-
     `<tex-math><?CDATA...?></tex-math>`
 
     Best to have an agreed form so that browsers can render the TeX natively.
