@@ -16,5 +16,10 @@ The status of this page is: draft recommendation.
 5. Standardize insertion of TeX math. Each publisher wants it differently. Here are 3 examples: 
  <tex-math><![CDATA[...]]></tex-math>, <tex-math><![CDATA[$$...$$]]></tex-math>, <tex-math><?CDATA...?></tex-math>. Best to have an agreed form so that browsers can render the TeX natively.
 6. Add element to capture TeX definitions used by author, e.g. 
-<tex-defs>\def\rmi{{\rm i}}...\def\rme{{\rm e}}</tex-defs>. The element would go at the start of  "article-meta", so that even the title can include author macros.
+> <tex-defs>
+> \def\rmi{{\rm i}}
+> ...
+> \def\rme{{\rm e}}
+> </tex-defs>
+The element would go at the start of  "article-meta", so that even the title can include author macros.
 
