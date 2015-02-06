@@ -15,10 +15,8 @@ The status of this page is: draft recommendation.
 4. Images of the math may be supplied along with the markup, but they should be included in an <alternatives> element within &lt;inline-formula> or &lt;disp-formula>. (see [JATS documentation - &lt;alternatives>](http://jats.nlm.nih.gov/archiving/tag-library/1.1d1/?elem=alternatives)
 5. Standardize insertion of TeX math. Each publisher wants it differently. Here are 3 examples: 
 
-`<tex-math><![CDATA[...]]></tex-math>
-
+`<tex-math><![CDATA[...]]></tex-math>`
 `<tex-math><![CDATA[$$...$$]]></tex-math>`
-
 `<tex-math><?CDATA...?></tex-math>`
 
  Best to have an agreed form so that browsers can render the TeX natively.
