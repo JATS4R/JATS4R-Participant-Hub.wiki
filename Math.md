@@ -13,7 +13,7 @@ The status of this page is: draft recommendation.
 2. There should be one and only one expression tagged in each &lt;inline-formula> and &lt;disp-formula>.
 3. All math should be supplied as markup&#x2015;either as [&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math), [&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math), or plain JATS markup. 
 4. Images of the math may be supplied along with the markup, but they should be included in an 
-  [<alternatives>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives) element within 
+  [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives) element within 
   &lt;inline-formula> or &lt;disp-formula>. 
 5. Standardize insertion of TeX math. Each publisher wants it differently. Here are 3 examples: 
 
