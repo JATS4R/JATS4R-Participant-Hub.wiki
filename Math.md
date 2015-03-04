@@ -27,16 +27,17 @@ The status of this page is: draft recommendation.
   &lt;inline-formula> or &lt;disp-formula>. 
 5. [TBD] Standardize insertion of TeX math.
 
-6. [Suggestion] Add element to capture TeX definitions used by author. For example:
+6. [Suggestion---see [issue #40](https://github.com/JATS4R/elements/issues/40)] Add element to capture TeX definitions used by author. For example:
 
     ```
-    <tex-defs>
-    \def\rmi{{\rm i}}
-    ...
-    \def\rme{{\rm e}}
-    </tex-defs>
+    <article-meta>
+      ...
+      <custom-meta specific-use="tex-math">
+        \def\rmi{{\rm i}}
+        \def\rme{{\rm e}}
+      </custom-meta>
+    </article-meta>
     ```
 
-    The element would go at the start of  "article-meta", so that even the title can include author macros.
-    We could, perhaps, use [&lt;custom-meta>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-custom-meta) for this.
+    The element would go within  "article-meta", so that even the title could include author macros.
 
