@@ -123,3 +123,30 @@ For multipart documents, the metadata associated with any \<permissions> element
   <book-back>...</book-back>
 </book>
 ```
+
+## Applicability of permissions tags
+
+Per the [JATS schema](http://jatspan.org/niso/publishing-1.0/#p=elem-permissions),
+the &lt;permissions> element is allowed within many other elements.
+
+The following table specifies what content is covered by a &lt;permissions> element that
+appears in a given location.
+
+| `permissions` container | Element to which permissions apply | Notes |
+|-----------------------|------------------------------------|-------|
+| `array` | `array` | Self |
+| `article-meta` | `article` | Closest parent `article` element |
+| `boxed-text` | `boxed-text` | Self |
+| `chem-struct-wrap` | `chem-struct-wrap` | Self |
+| `disp-quote` | `disp-quote` | Self |
+| `fig` | ? | The whole figure, and any associated files? |
+| `front-stub` | `response` or `sub-article` | The closest `response` or `sub-article` parent |
+| `graphic` | `graphic` | The image file (`@xlink:href`) - and its description? |
+| `media` | `media` | The media file (`@xlink:href`) - and its description? |
+| `preformat` | `preformat` | Probably intended for code blocks? |
+| `sec-meta` | `sec` | Closest parent `sec` element |
+| `statement` | `statement` | Self |
+| `supplementary-material` | `supplementary-material` | The supplemental file (@xlink:href) - and its description? What about `inline-supplementary-material`? |
+| `table-wrap` | `table-wrap` | The table, caption etc |
+| `table-wrap-foot` | `table-wrap` | Closest parent `table-wrap` element |
+| `verse-group` | `verse-group` | Self |
