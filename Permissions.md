@@ -64,8 +64,10 @@ For multipart documents, the metadata associated with any \<permissions> element
 <book>
   <book-meta>
     ...
-    <!-- The top-level permissions apply to the book as a whole, and any of its parts, unless
-      a part has its own permissions element. -->
+    <!-- 
+      The top-level permissions apply to the book as a whole, and any of its 
+      parts, unless a part has its own permissions element.
+    -->
     <permissions>
       <copyright-statement>Margaret Harper Mills and Warwick Gould, CC BY-NC-ND</copyright-statement>
       <copyright-year>2013</copyright-year>
@@ -79,13 +81,18 @@ For multipart documents, the metadata associated with any \<permissions> element
     <book-part id="ch1" book-part-type="chapter">
       <book-part-meta>
         ...
-        <!-- This book part is published under a different copyright, and so needs its own
-          permissions element. -->
+        <!-- 
+          This book part is published under a different copyright, and so 
+          needs its own permissions element. 
+        -->
         <permissions>
           <copyright-statement>Warwick Gould, CC BY-NC-ND 4.0</copyright-statement>
           <copyright-year>2013</copyright-year>
-          <!-- Even though the license URI is the same as that for the book, it must be repeated,
-            otherwise this part would be considered to be "all rights reserved". -->
+          <!-- 
+            Even though the license URI is the same as that for the book, it 
+            must be repeated,  otherwise this part would be considered to be 
+            "all rights reserved". 
+          -->
           <license xlink:href="http://creativecommons.org/licenses/by-nc-nd/4.0/"/>
             <license-p>This chapter is published under ...</license-p>
           </license>
@@ -97,8 +104,10 @@ For multipart documents, the metadata associated with any \<permissions> element
         <fig id="fig1">
           <label>Fig. 1</label>
           <caption>...</caption>
-          <!-- This particular image is also published under a different copyright, and is, in
-            fact, all rights reserved. -->
+          <!-- 
+            This particular image is also published under a different copyright, 
+            and is, in fact, all rights reserved. 
+          -->
           <permissions>
             <copyright-statement>The National Portrait Gallery, London. All rights 
               reserved</copyright-statement>
