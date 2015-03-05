@@ -25,7 +25,7 @@ The status of this page is: draft recommendation.
   [&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). Images of the math may be 
   supplied along with the markup, but they should be included in an &lt;alternatives&gt; element within 
   &lt;inline-formula> or &lt;disp-formula>. 
-4. [TBD] Standardize insertion of TeX math.
+4. TeX math should conform to the recommendations below.
 
 5. Custom TeX definitions may be supplied at the article level using &lt;custom-meta&gt; with a &lt;meta-name&gt; value of "tex-math-definitions"
 
@@ -42,4 +42,42 @@ The status of this page is: draft recommendation.
     </article-meta>
     ```
 
- 
+
+## TeX math
+
+The content of the \<tex-math> element should be math-mode LaTeX, *without* the delimiters that are normally used to switch into / out of math mode (`\\[...\\]`, `\\(...\\)`, `$$...$$`, etc.). For example:
+
+```xml
+<disp-formula>
+  <tex-math id='M1'>a = b</tex-math>
+</disp-formula>
+```
+
+> ***Rationale:*** the TeX enclosed in the \<tex-math> element is only used within JATS articles to produce mathematics, so specifying that the content is in math-mode precludes ambiguities that could arise if more general-purpose TeX structures were included (such as, for example, commands to produce tables of contents).
+
+The only exception to this is that a subset of the LaTeX environments can be used to wrap the entire contents. (These are normally not permitted in math-mode.) These are typically used to specify alignment for multi-line equations.  These are of the form `\begin{XXX} ... \end{XXX}`. Those environments that are permitted by MathJax are also allowed within the \<tex-math> element; see [MathJax TeX and LaTeX Support - Environments](http://docs.mathjax.org/en/latest/tex.html#environments) for a list. For example:
+
+```xml
+<disp-formula>
+  <tex-math id='M1'>
+    \begin{align*}
+      x^2 + y^2 &amp; = 1\\
+      x         &amp; = \sqrt{1-y^2}
+    \end{align*}
+  </tex-math>
+</disp-formula>
+```
+
+Note that XML CDATA sections can be used to aid in embedding TeX markup within the XML of a JATS document.  This obviates the need to use escape sequences such as `&amp;` for an ampersand. Using a CDATA section, the previous example would appear as follows.
+
+```xml
+<disp-formula>
+  <tex-math id='M1'><![CDATA[
+    \begin{align*}
+      x^2 + y^2 & = 1\\
+      x         & = \sqrt{1-y^2}
+    \end{align*}
+  ]]></tex-math>
+</disp-formula>
+```
+
