@@ -70,7 +70,7 @@ Note that XML CDATA sections can be used to aid in embedding TeX markup within t
 
 TeX macros can be defined in a \<custom-meta> element, with the \<meta-name> element value set to "tex-math-definitions". For example:
 
-```
+```xml
 <article-meta>
   ...
   <custom-meta>
