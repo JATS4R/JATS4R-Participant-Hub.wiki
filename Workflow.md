@@ -1,11 +1,11 @@
 [Discuss this page on [issue #9](https://github.com/JATS4R/elements/issues/9)]
 
-Our workflow will be to iterate through a list of areas in the [http://www.niso.org/apps/group_public/document.php?document_id=10591 JATS standard], the [http://jats.nlm.nih.gov/ JATS documentation] and the [http://www.ncbi.nlm.nih.gov/pmc/pmcdoc/tagging-guidelines/article/style.html PubMed Central Tagging Guidelines] where we can improve tagging standards and practice.
+Our workflow will be to iterate through a list of areas in the [JATS standard](http://www.niso.org/apps/group_public/document.php?document_id=10591), the [JATS documentation](http://jats.nlm.nih.gov/) and the [PubMed Central Tagging Guidelines](http://www.ncbi.nlm.nih.gov/pmc/pmcdoc/tagging-guidelines/article/style.html) where we can improve tagging standards and practice.
 
 For each element, we will 
 * review existing practices,
 * agree on best practice, 
-* issue [[Draft recommendations|draft recommendations]], 
+* issue [[draft recommendations]], 
 * invite community feedback,
 * issue formal recommendations,
 * implement tools to help publishers identify whether their XML is compliant, 
