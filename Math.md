@@ -16,8 +16,8 @@ The status of this page is: draft recommendation.
   equations).
 2. There should be one and only one expression tagged in each &lt;inline-formula> and &lt;disp-formula>.
   That is,
-  &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;tex-math&gt;, or one &lt;mml:math&gt;, 
-  *or* one [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives). If 
+  &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;tex-math&gt; or one &lt;mml:math&gt; 
+  or one [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives). If 
   &lt;alternatives&gt; is used, each representation within it should be correct and complete and be logically 
   equivalent. There is no explicit or implied preferred representation within &lt;alternatives&gt;.
 3. All math should be supplied as markup―either as 
@@ -25,19 +25,21 @@ The status of this page is: draft recommendation.
   [&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). Images of the math may be 
   supplied along with the markup, but they should be included in an &lt;alternatives&gt; element within 
   &lt;inline-formula> or &lt;disp-formula>. 
-5. [TBD] Standardize insertion of TeX math.
+4. [TBD] Standardize insertion of TeX math.
 
-6. [Suggestion---see [issue #40](https://github.com/JATS4R/elements/issues/40)] Add element to capture TeX definitions used by author. For example:
+5. Custom TeX definitions may be supplied at the article level using &lt;custom-meta&gt; with a &lt;meta-name&gt; value of "tex-math-definitions"
 
     ```
     <article-meta>
       ...
-      <custom-meta specific-use="tex-math">
-        \def\rmi{{\rm i}}
-        \def\rme{{\rm e}}
+      <custom-meta>
+         <meta-name>tex-math-definitions</meta-name>
+         <meta-value>
+              \def\rmi{{\rm i}}
+              \def\rme{{\rm e}}
+         </meta-value>
       </custom-meta>
     </article-meta>
     ```
 
-    The element would go within  "article-meta", so that even the title could include author macros.
-
+ 
