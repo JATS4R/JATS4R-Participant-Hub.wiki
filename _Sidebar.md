@@ -1,6 +1,6 @@
-**[Workflow]()**
+**[[Workflow]]**
 
-**[Draft recommendations]()**
+**[[Draft recommendations]]**
 
-* [Permissions](Permissions)
-* [Math](Math)
+* [[Permissions]]
+* [[Math]]
