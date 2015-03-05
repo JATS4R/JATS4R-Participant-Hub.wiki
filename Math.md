@@ -68,14 +68,17 @@ Note that XML CDATA sections can be used to aid in embedding TeX markup within t
 
 ### TeX math macro definitions
 
-TeX macros can be defined in a \<custom-meta> element, with the @specific-use attribute set to "tex-math-definitions". For example:
+TeX macros can be defined in a \<custom-meta> element, with the \<meta-name> element value set to "tex-math-definitions". For example:
 
 ```
 <article-meta>
   ...
-  <custom-meta specific-use="tex-math-definitions">
-    \def\rmi{{\rm i}}
-    \def\rme{{\rm e}}
+  <custom-meta>
+    <meta-name>tex-math-definitions</meta-name>
+    <meta-value>
+      \def\rmi{{\rm i}}
+      \def\rme{{\rm e}}
+    </meta-value>
   </custom-meta>
 </article-meta>
 ```
