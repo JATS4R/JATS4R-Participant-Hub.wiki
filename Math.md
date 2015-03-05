@@ -16,7 +16,7 @@ The status of this page is: draft recommendation.
   equations).
 2. There should be one and only one expression tagged in each &lt;inline-formula> and &lt;disp-formula>.
   That is,
-  &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;tex-math&gt;, one &lt;mml:math&gt;, 
+  &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;tex-math&gt;, or one &lt;mml:math&gt;, 
   *or* one [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives). If 
   &lt;alternatives&gt; is used, each representation within it should be correct and complete and be logically 
   equivalent. There is no explicit or implied preferred representation within &lt;alternatives&gt;.
