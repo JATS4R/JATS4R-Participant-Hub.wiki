@@ -27,21 +27,6 @@ The status of this page is: draft recommendation.
   &lt;inline-formula> or &lt;disp-formula>. 
 4. TeX math should conform to the recommendations below.
 
-5. Custom TeX definitions may be supplied at the article level using &lt;custom-meta&gt; with a &lt;meta-name&gt; value of "tex-math-definitions"
-
-    ```
-    <article-meta>
-      ...
-      <custom-meta>
-         <meta-name>tex-math-definitions</meta-name>
-         <meta-value>
-              \def\rmi{{\rm i}}
-              \def\rme{{\rm e}}
-         </meta-value>
-      </custom-meta>
-    </article-meta>
-    ```
-
 
 ## TeX math
 
@@ -80,4 +65,22 @@ Note that XML CDATA sections can be used to aid in embedding TeX markup within t
   ]]></tex-math>
 </disp-formula>
 ```
+
+### TeX math macro definitions
+
+TeX macros can be defined in a \<custom-meta> element, with the @specific-use attribute set to "tex-math-definitions". For example:
+
+```
+<article-meta>
+  ...
+  <custom-meta specific-use="tex-math-definitions">
+    \def\rmi{{\rm i}}
+    \def\rme{{\rm e}}
+  </custom-meta>
+</article-meta>
+```
+
+The macros defined within this element could then be used in any TeX equation within the article.
+
+
 
