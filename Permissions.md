@@ -124,7 +124,7 @@ For multipart documents, the metadata associated with any \<permissions> element
 </book>
 ```
 
-## Applicability of permissions tags
+## Applicability of permissions elements
 
 Per the [JATS schema](http://jatspan.org/niso/publishing-1.0/#p=elem-permissions),
 the &lt;permissions> element is allowed within many other elements.
