@@ -32,7 +32,45 @@ All math should be supplied as markup―either as
 [&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or 
 [&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). Images of the math may be 
 supplied along with the markup, but they should be included in an &lt;alternatives&gt; element within 
-&lt;inline-formula> or &lt;disp-formula>. 
+&lt;inline-formula> or &lt;disp-formula>.
+
+The following example illustrates how a single equation can be provided in three alternative, equivalent
+forms.
+
+This is a good example of how to use &lt;alternatives>
+
+```xml
+<p>Protein abundance was expressed by means of the normalized spectral 
+  abundance factor (NSAF). NSAF was calculated as follows: 
+  <inline-formula id="IEq1">
+    <alternatives>
+      <tex-math id="M1">\mathrm{NSAF}=\mathrm{SAFi} /
+        {\displaystyle {\sum}_{i=1}^N SAFi}</tex-math>
+      <mml:math id="M2">
+        <mml:mi mathvariant="normal">NSAF</mml:mi>
+        <mml:mo>=</mml:mo>
+        <mml:mi mathvariant="normal">SAFi</mml:mi>
+        <mml:mo stretchy="true">/</mml:mo>
+        <mml:mstyle displaystyle="true">
+          <mml:msubsup>
+            <mml:mo>&#x02211;</mml:mo>
+            <mml:mrow>
+              <mml:mi>i</mml:mi>
+              <mml:mo>=</mml:mo>
+              <mml:mn>1</mml:mn>
+            </mml:mrow>
+            <mml:mi>N</mml:mi>
+          </mml:msubsup>
+          <mml:mrow>
+            <mml:mi mathvariant="italic">SAFi</mml:mi>
+          </mml:mrow>
+        </mml:mstyle>
+      </mml:math>
+      <inline-graphic xlink:href="12953_2014_44_Article_IEq1.gif"/>
+    </alternatives>
+  </inline-formula>, where subscript i ....</p>
+```
+
 
 
 ## TeX math
