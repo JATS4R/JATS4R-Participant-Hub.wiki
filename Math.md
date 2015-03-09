@@ -9,7 +9,7 @@ The status of this page is: draft recommendation.
 
 ## Recommendations
 
-1. All math expressions should be tagged in an 
+1. All mathematical expressions should be enclosed in an 
   [&lt;inline-formula>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-inline-formula) element (for 
   expressions within the flow of text) or a 
   [&lt;disp-formula>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-disp-formula) element (for display 
