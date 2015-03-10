@@ -40,8 +40,7 @@ forms.
 This is a good example of how to use &lt;alternatives>
 
 ```xml
-<p>Protein abundance was expressed by means of the normalized spectral 
-  abundance factor (NSAF). NSAF was calculated as follows: 
+<p>This was calculated as follows: 
   <inline-formula id="IEq1">
     <alternatives>
       <tex-math id="M1">\mathrm{NSAF}=\mathrm{SAFi} /
