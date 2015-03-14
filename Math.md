@@ -31,7 +31,7 @@ logically equivalent. There is no explicit or implied preferred representation w
 All math should be supplied as markup―either as 
 [&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or 
 [&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). Images of the math may be 
-supplied along with the markup, but they should be included in an &lt;alternatives&gt; element within 
+supplied along with the markup. If so, they should be included in an &lt;alternatives&gt; element within 
 &lt;inline-formula> or &lt;disp-formula>.
 
 The following example illustrates how a single equation can be provided in three alternative, equivalent
