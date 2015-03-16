@@ -22,12 +22,11 @@ The number of reservoir holes for this pattern is
 <inline-formula id='M1'><tex-math>\frac{5}{4}</tex-math></inline-formula>.
 ```
 
-The formula tags &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;mml:math&gt; or one &lt;tex-math&gt; or one [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives), where &lt;alternatives&gt; may contain any combination of &lt;array&gt;, &lt;graphic&gt;, &lt;mml:math&gt;, &lt;tex-math&gt; etc. If &lt;alternatives&gt; is used, each representation within it should be correct and complete and be logically equivalent. There is no explicit or implied preferred representation within &lt;alternatives&gt;. 
+The use of images to represent mathematical expressions is strongly discouraged. Math should be marked up within &lt;inline-formula&gt; and &lt;disp-formula&gt; using either [&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or [&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). If a graphical version of a mathematical expression is needed due to display requirements, &lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives) should be used. This should be placed within &lt;inline-formula&gt; or &lt;disp-formula&gt; and should contain the graphical version within &lt;graphic&gt; alongside the equivalent &lt;mml:math&gt; or &lt;tex-math&gt; mark-up.
 
-Images of mathematical formulas are discouraged except when the mathematics cannot be represented using markup. All math should be supplied as markup―either as 
-[&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or 
-[&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). If preferred due to display requirements, an image of the math may be supplied along with the markup. If so, it should be included along with the &lt;mml:math&gt; or &lt;tex-math&gt; version in an &lt;alternatives&gt; element
-within &lt;inline-formula> or &lt;disp-formula&gt;.
+&lt;alternatives&gt; may contain any combination of representations (&lt;graphic&gt;, &lt;mml:math&gt;, &lt;tex-math&gt;) but where it is used, each representation should be correct, complete and logically equivalent with every other representation present. There is no explicit or implied preferred representation within &lt;alternatives&gt;.
+
+The only instance in which the graphic representation of a mathematical expression should be used within &lt;alternatives&gt; without the equivalent mark-up is where that expression is so complicated that it cannot be represented in mark-up at all.
 
 The following example illustrates how a single equation can be provided in three alternative, equivalent
 forms.
