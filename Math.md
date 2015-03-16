@@ -22,9 +22,7 @@ The number of reservoir holes for this pattern is
 <inline-formula id='M1'><tex-math>\frac{5}{4}</tex-math></inline-formula>.
 ```
 
-There should be one and only one expression tagged in each &lt;inline-formula&gt; and &lt;disp-formula&gt;.
-That is, &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;mml:math&gt; or one &lt;tex-math&gt; or one [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives). 
-If &lt;alternatives&gt; is used, each representation within it should be correct and complete and be logically equivalent. There is no explicit or implied preferred representation within &lt;alternatives&gt;. 
+The formula tags &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;mml:math&gt; or one &lt;tex-math&gt; or one [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives), where &lt;alternatives&gt; may contain any combination of &lt;array&gt;, &lt;graphic&gt;, &lt;mml:math&gt;, &lt;tex-math&gt; etc. If &lt;alternatives&gt; is used, each representation within it should be correct and complete and be logically equivalent. There is no explicit or implied preferred representation within &lt;alternatives&gt;. 
 
 Images of mathematical formulas are discouraged except when the mathematics cannot be represented using markup. All math should be supplied as markup―either as 
 [&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or 
