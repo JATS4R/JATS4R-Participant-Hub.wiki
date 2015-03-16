@@ -24,13 +24,12 @@ The number of reservoir holes for this pattern is
 
 There should be one and only one expression tagged in each &lt;inline-formula&gt; and &lt;disp-formula&gt;.
 That is, &lt;inline-formula&gt; and &lt;disp-formula&gt; must contain one &lt;mml:math&gt; or one &lt;tex-math&gt; or one [&lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives). 
-If &lt;alternatives&gt; is used, each representation within it should be correct and complete and be logically equivalent. There is no explicit or implied preferred representation within &lt;alternatives&gt;. Graphical representations of mathematical formulas are discouraged except when the mathematics cannot be represented using &lt;mml:math&gt; or &lt;tex-math&gt;. Wherever possible, if a graphic version of an equation is provided in &lt;alternatives&gt; due to display requirements, the corresponding &lt;mml:math&gt; or &lt;tex-math&gt; should also be provided.
+If &lt;alternatives&gt; is used, each representation within it should be correct and complete and be logically equivalent. There is no explicit or implied preferred representation within &lt;alternatives&gt;. 
 
-All math should be supplied as markup―either as 
+Images of mathematical formulas are discouraged except when the mathematics cannot be represented using markup. All math should be supplied as markup―either as 
 [&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or 
-[&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). Images of the math may be 
-supplied along with the markup. If so, they should be included in an &lt;alternatives&gt; element within 
-&lt;inline-formula> or &lt;disp-formula&gt;.
+[&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). If preferred due to display requirements, an image of the math may be supplied along with the markup. If so, it should be included along with the &lt;mml:math&gt; or &lt;tex-math&gt; version in an &lt;alternatives&gt; element
+within &lt;inline-formula> or &lt;disp-formula&gt;.
 
 The following example illustrates how a single equation can be provided in three alternative, equivalent
 forms.
@@ -126,6 +125,5 @@ TeX macros can be defined in a \<custom-meta> element, with the \<meta-name> ele
 ```
 
 The macros defined within this element could then be used in any TeX equation within the article.
-
 
 
