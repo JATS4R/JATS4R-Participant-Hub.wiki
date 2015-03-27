@@ -26,7 +26,7 @@ The use of images to represent mathematical expressions is strongly discouraged.
 
 &lt;alternatives&gt; may contain any combination of representations (&lt;graphic&gt;, &lt;mml:math&gt;, &lt;tex-math&gt;) but where it is used, each representation should be correct, complete and logically equivalent with every other representation present. There is no explicit or implied preferred representation within &lt;alternatives&gt;.
 
-The only instance in which the graphic representation of a mathematical expression should be used within &lt;alternatives&gt; without the equivalent mark-up is where that expression is so complicated that it cannot be represented in mark-up at all.
+The only instance in which the graphic representation of a mathematical expression should be used outside of &lt;alternatives&gt; and without the equivalent mark-up is where that expression is so complicated that it cannot be represented in mark-up at all.
 
 The following example illustrates how a single equation can be provided in three alternative, equivalent
 forms.
