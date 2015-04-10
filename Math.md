@@ -22,7 +22,7 @@ The number of reservoir holes for this pattern is
 <inline-formula id='M1'><tex-math>\frac{5}{4}</tex-math></inline-formula>.
 ```
 
-The use of images to represent mathematical expressions is strongly discouraged. Math should be marked up within &lt;inline-formula&gt; and &lt;disp-formula&gt; using either [&lt;tex-math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or [&lt;mml:math>](http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). If a graphical version of a mathematical expression is needed due to display requirements, &lt;alternatives&gt;](http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives) should be used. This should be placed within &lt;inline-formula&gt; or &lt;disp-formula&gt; and should contain the graphical version within &lt;graphic&gt; alongside the equivalent &lt;mml:math&gt; or &lt;tex-math&gt; mark-up.
+The use of images to represent mathematical expressions is strongly discouraged. Math should be marked up within &lt;inline-formula&gt; and &lt;disp-formula&gt; using either &lt;tex-math&gt;(http://jatspan.org/niso/publishing-1.1d1/#p=elem-tex-math) or &lt;mml:math&gt;(http://jatspan.org/niso/publishing-1.1d1/#p=elem-mml-math). If a graphical version of a mathematical expression is needed due to display requirements, &lt;alternatives&gt;(http://jatspan.org/niso/publishing-1.1d1/#p=elem-alternatives) should be used. This should be placed within &lt;inline-formula&gt; or &lt;disp-formula&gt; and should contain the graphical version within &lt;graphic&gt; alongside the equivalent &lt;mml:math&gt; or &lt;tex-math&gt; mark-up.
 
 &lt;alternatives&gt; may contain any combination of representations (&lt;graphic&gt;, &lt;mml:math&gt;, &lt;tex-math&gt;) but where it is used, each representation should be correct, complete and logically equivalent with every other representation present. There is no explicit or implied preferred representation within &lt;alternatives&gt;.
 
@@ -68,7 +68,7 @@ This is a good example of how to use &lt;alternatives&gt;
 
 ## TeX math
 
-The content of the \<tex-math> element should be math-mode LaTeX, *without* the delimiters that are normally used to switch into / out of math mode (`\\[...\\]`, `\\(...\\)`, `$$...$$`, etc.). For example:
+The content of the \<tex-math> element should be math-mode LaTeX, *without* the delimiters that are normally used to switch into and out of math mode (`\\[...\\]`, `\\(...\\)`, `$$...$$`, etc.). For example:
 
 ```xml
 <disp-formula>
