@@ -125,7 +125,7 @@ Every other component of the document will be considered to inherit the permissi
   <book-back>...</book-back>
 </book>
 ```
-```
+```xml
 <article>
   <front>
        ...
