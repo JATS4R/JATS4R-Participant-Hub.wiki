@@ -56,9 +56,11 @@ The \<license-p> element is intended to be human-readable documentation, and any
 
 ### Multiple licenses for different components
 
-[See the [Open Book Publisher's example](https://github.com/JATS4R/elements/blob/master/permissions.md#open-book-publishers) and [issue #8](https://github.com/JATS4R/elements/issues/8).]
+[See for example the [Open Book Publisher's example](https://github.com/JATS4R/elements/blob/master/permissions.md#open-book-publishers)]
 
-For multipart documents, the metadata associated with any \<permissions> element is considered to be inherited by all of the child parts, unless a given part has its own \<permissions> element.  If the child has a \<permissions>, then that element must be complete, and won't inherit any of the metadata (copyright or license) from the parent.  This is illustrated in the following example.
+In some cases a document may consist of multiple components (such as a books split into chapters or an article containing figures and table), where one or more of the individual components is published under a different license from that applied to the rest of the article. So, for example a CC-BY journal article may contain a figure reproduced from an article published under a non-CC-BY licence. That figure must then contain a separate \<permissions> element.
+
+Every other component of the document will be considered to inherit the permissions as set out in the \<article-meta> (or equivalent section). The separate \<permissions> provided for the figure must be complete, containing \<copyright-statement>, \<copyright-year>, \<copyright-holder> and \<license>. This is illustrated for a book and a journal, respectively, in the following examples.
 
 ```xml
 <book>
@@ -123,13 +125,63 @@ For multipart documents, the metadata associated with any \<permissions> element
   <book-back>...</book-back>
 </book>
 ```
+```
+<article>
+  <front>
+       ...
+            <permissions>
+                <copyright-statement>&#xa9; 2012, Alegado et al</copyright-statement>
+                <copyright-year>2012</copyright-year>
+                <copyright-holder>Alegado et al</copyright-holder>
+                <license xlink:href="http://creativecommons.org/licenses/by/4.0/">
+                    <license-p>This article is distributed under the terms of the <ext-link
+                            ext-link-type="uri"
+                            xlink:href="http://creativecommons.org/licenses/by/4.0/">Creative
+                            Commons Attribution License</ext-link>, which permits unrestricted use
+                        and redistribution provided that the original author and source are
+                        credited.</license-p>
+                </license>
+            </permissions>
+       ...
+   </front>
+   <body>
+       ...
+                <fig id="fig2" position="float">
+                    <label>Figure 2.</label>
+                    <caption> . . . </caption>
+                    <graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="elife00013f002"/>
+                    <permissions>
+                        <copyright-statement>© 1977 Thieme Medical Publishers. All Rights Reserved.</copyright-statement>
+                        <copyright-year>1977</copyright-year>
+                        <copyright-holder>Thieme Medical Publishers</copyright-holder>
+                        <license>
+                            <license-p>Figure 1, lower panel, is reproduced from <xref ref-type="bibr"  rid="bib45">Hughes and Sperandio, 2008</xref> with permission.</license-p>
+                        </license>
+                    </permissions>
+                    <permissions>
+                        <copyright-statement>© 2007 Elsevier Masson SAS. All rights reserved</copyright-statement>
+                        <copyright-year>2007</copyright-year>
+                        <copyright-holder>Elsevier Masson SAS</copyright-holder>
+                        <license>
+                            <license-p>The patient figure in Figure 6, part <bold>A</bold> is reproduced from 
+                                <xref ref-type="bibr" rid="bib58">Koropatnick et al., 2004</xref>, <italic>European Journal of Medical Genetics</italic> with permission.</license-p>
+                        </license>
+                    </permissions>
+                </fig>
+
+   ...
+   </body>
+   ...
+</article>
+
+```
 
 ## Applicability of permissions elements
 
 Per the [JATS schema](http://jatspan.org/niso/publishing-1.0/#p=elem-permissions),
-the &lt;permissions> element is allowed within many other elements.
+the \<permissions> element is allowed within many other elements.
 
-The following table specifies what content is covered by a &lt;permissions> element that
+The following table specifies what content is covered by a \<permissions> element that
 appears in a given location.
 
 | `permissions` container | Element to which permissions apply | Notes |
