@@ -1,6 +1,6 @@
 ## Status
 
-The status of this page is: draft recommendation.
+The status of this page is: final recommendation.
 
 ## See also
 
