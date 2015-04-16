@@ -1,8 +1,7 @@
-* [[JATS4R schema processing instruction]]
-
 * [[Workflow]]
 
 * [[Draft recommendations]]
+    * [[JATS4R schema processing instruction]]
 
 * [[Final recommendations]]
 
