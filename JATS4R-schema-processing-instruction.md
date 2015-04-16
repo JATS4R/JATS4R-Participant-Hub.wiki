@@ -11,7 +11,7 @@ Articles that conform to the JATS4R recommendations should include an `xml-model
 For example, 
 
 ```xml
-<?xml-model href="http://jats4r.org/schematron/jats4r-0.1.sch" 
+<?xml-model href="http://jats4r.org/schema/0.1/jats4r.sch" 
     schematypens="http://purl.oclc.org/dsdl/schematron" title="JATS4R 0.1"?>
 ```
 
