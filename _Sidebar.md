@@ -1,7 +1,9 @@
 **[[Workflow]]**
 
 **[[Draft recommendations]]**
+  * [[JATS4R schema processing instruction]]
 
-* [[JATS4R schema processing instruction]]
-* [[Permissions]]
-* [[Math]]
+**[[Final recommendations]]**
+  * [[Permissions]]
+  * [[Math]]
+
