@@ -9,9 +9,8 @@ For each element, we will
 * agree on best practice, 
 * issue [[draft recommendations]], 
 * invite community feedback,
-* issue formal recommendations,
-* implement tools to help publishers identify whether their XML is compliant, 
-* disseminate best practice tagging guidelines, 
+* issue formal recommendations, implement tools to help publishers identify whether their XML is compliant, 
+ and disseminate best practice tagging guidelines, 
 * publish reports on compliance - where it can be determined. 
 
 We are currently assembling our initial set of areas that we want to focus on, and we will publish those here. 
