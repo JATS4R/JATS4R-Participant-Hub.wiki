@@ -22,16 +22,14 @@ The number of reservoir holes for this pattern is
 <inline-formula id='M1'><tex-math>\frac{5}{4}</tex-math></inline-formula>.
 ```
 
-The use of images to represent mathematical expressions is strongly discouraged. Math should be marked up within &lt;inline-formula&gt; and &lt;disp-formula&gt; using either &lt;tex-math&gt; or &lt;mml:math&gt;. If a graphical version of a mathematical expression is needed due to display requirements, &lt;alternatives&gt; should be used. This should be placed within &lt;inline-formula&gt; or &lt;disp-formula&gt; and should contain the graphical version within &lt;graphic&gt; alongside the equivalent &lt;mml:math&gt; or &lt;tex-math&gt; mark-up.
+The use of images to represent mathematical expressions is strongly discouraged. Math should be marked up within &lt;inline-formula&gt; and &lt;disp-formula&gt; using either &lt;tex-math&gt; or &lt;mml:math&gt;. If a graphical version of a mathematical expression is needed due to display requirements, &lt;alternatives&gt; should be used. This should be placed within &lt;inline-formula&gt; or &lt;disp-formula&gt; and should contain the graphical version within &lt;inline-graphic&gt; (for and &lt;inline-formula&gt;) or &lt;graphic&gt; (for a &lt;disp-formula&lt;) alongside the equivalent &lt;mml:math&gt; or &lt;tex-math&gt; mark-up.
 
-&lt;alternatives&gt; may contain any combination of representations (&lt;graphic&gt;, &lt;mml:math&gt;, &lt;tex-math&gt;) but where it is used, each representation should be correct, complete and logically equivalent with every other representation present. There is no explicit or implied preferred representation within &lt;alternatives&gt;.
+&lt;alternatives&gt; may contain any combination of representations (&lt;graphic&gt;, &lt;mml:math&gt;, &lt;tex-math&gt;), but at most one of each. And, where used, each representation should be correct, complete and logically equivalent with every other representation present. There is no explicit or implied preferred representation within &lt;alternatives&gt;.
 
 The only instance in which the graphic representation of a mathematical expression should be used outside of &lt;alternatives&gt; and without the equivalent mark-up is where that expression is so complicated that it cannot be represented in mark-up at all.
 
-The following example illustrates how a single equation can be provided in three alternative, equivalent
+The following example illustrates how a single equation can be provided in three alternate, equivalent
 forms.
-
-This is a good example of how to use &lt;alternatives&gt;
 
 ```xml
 <p>This was calculated as follows: 
@@ -63,8 +61,6 @@ This is a good example of how to use &lt;alternatives&gt;
     </alternatives>
   </inline-formula>, where subscript i ....</p>
 ```
-
-
 
 ## TeX math
 
