@@ -187,8 +187,8 @@ the \<permissions> element is allowed within many other elements.
 The following table specifies what content is covered by a \<permissions> element that
 appears in a given location.
 
-| `permissions` container  | Element to which permissions apply |
-|--------------------------|------------------------------------|
+| `permissions` container  | Element to which permissions apply | Notes |
+|--------------------------|------------------------------------|-------|
 | `array`                  | `array`                    | Self |
 | `article-meta`           | `article`                  | Closest parent `article` element |
 | `boxed-text`             | `boxed-text`               | Self |
