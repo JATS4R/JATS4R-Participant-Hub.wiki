@@ -38,7 +38,7 @@ The \<license-p> element is intended to be human-readable documentation, and any
 
 
 
-```markup
+```xml
 <permissions>
   <copyright-statement>© 2014 Surname et al.</copyright-statement>
   <copyright-year>2014</copyright-year>
