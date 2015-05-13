@@ -1,4 +1,4 @@
-# High level workflow
+## High level workflow
 
 See also [this workflow diagram](https://drive.google.com/open?id=0B8n-nWqCI5WmenVvQ3hpWDR3V00&authuser=0)
 
@@ -17,7 +17,7 @@ For each element, we will
 We are currently assembling our initial set of areas that we want to focus on, and we will publish those here. 
 
 
-# Detailed procedure for new topics
+## Detailed procedure for new topics
 
 For each new topic that the group decides to address (see the [prioritization
 list](https://docs.google.com/spreadsheets/d/1wBqpxzCE-42u-pfXWl6Y4_zRKDa8UY4eruumlPg6B6g/edit)):
@@ -30,7 +30,7 @@ list](https://docs.google.com/spreadsheets/d/1wBqpxzCE-42u-pfXWl6Y4_zRKDa8UY4eru
 * Create a new GitHub issues label for this topic.
 * Create GitHub issues as needed, and invite participation
 
-# Detailed procedure for releasing new recommendations
+## Detailed procedure for releasing new recommendations
 
 * Through GitHub issues and collaborative editing, get consensus on a set of topics/recommendations
 * When there's a set of recommendations that are a candidate for release:
