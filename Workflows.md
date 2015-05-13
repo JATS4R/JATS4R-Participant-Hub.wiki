@@ -43,6 +43,7 @@ list](https://docs.google.com/spreadsheets/d/1wBqpxzCE-42u-pfXWl6Y4_zRKDa8UY4eru
     * Make the changes to those, creating new .sch files for each new topic
     * Change bin/setup.sh to set JATS4R_LATEST_VERSION to "1.3"
     * Run bin/process_schematron.sh to produce the new version's XSLT
+    * Migrate the draft recommendations from the wiki into full-fledged github pages Markdown files.
     * Fork the repo to a user account, create a gh-pages branch from the original's 1.3-rc branch,
       and push that up. It should then be viewable from, for example, http://klortho.github.io/jats4r.github.io/
     * Create a pull request from jats4r.github.io/1.3-rc to jats4r.github.io/master, and invite votes.
