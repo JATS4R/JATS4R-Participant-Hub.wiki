@@ -9,5 +9,3 @@ This is the GitHub wiki for the JATS for Reuse (JATS4R) group. For more informat
 * [[Workflow]]
 * [[Draft recommendations]]
     * [[JATS4R schema processing instruction]]
-* [[Final recommendations]]
-
