@@ -6,6 +6,6 @@ This is the GitHub wiki for the JATS for Reuse (JATS4R) group. For more informat
 
 ## Contents of this wiki
 
-* [[Workflow]]
+* [[Workflows]]
 * [[Draft recommendations]]
     * [[JATS4R schema processing instruction]]
