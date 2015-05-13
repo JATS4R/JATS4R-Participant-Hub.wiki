@@ -1,6 +1,6 @@
 ## High level workflow
 
-[[high-level-workflow.png|width=600px]]
+[[high-level-workflow.png|width=500px]]
 
 Edit this diagram [here](https://drive.google.com/open?id=0B8n-nWqCI5WmenVvQ3hpWDR3V00&authuser=0)
 
