@@ -1,7 +1,6 @@
 **[[Workflows]]**
 
 **Draft recommendations**
-  * [[JATS4R schema processing instruction]]
   * [[abstract]]
   * [[affiliations]]
   * [[appendices]]
