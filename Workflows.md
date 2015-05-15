@@ -10,7 +10,7 @@ For each element, we will
 
 * review existing practices,
 * agree on best practice, 
-* issue [[draft recommendations]], 
+* issue draft recommendations, 
 * invite community feedback,
 * issue formal recommendations, implement tools to help publishers identify whether their XML is compliant, 
  and disseminate best practice tagging guidelines, 
