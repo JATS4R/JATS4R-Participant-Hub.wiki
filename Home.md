@@ -9,6 +9,10 @@ Quick links
 * **Mailing lists:**
   * [jats4r](https://groups.google.com/forum/#!forum/jats4r) - for participants
   * [jats4r-admin](https://groups.google.com/forum/#!forum/jats4r-admin) - for administrators
+* **[Topics](http://jats4r.org/topics.html)** - see here for links to draft recommendations, and their 
+  associated issues.
+* **Subprojects:**
+  * [Site redesign](https://github.com/JATS4R/JATS4R-Participant-Hub/wiki/Site-redesign)
 * **[[Workflows]]**
 
 Tagging examples
