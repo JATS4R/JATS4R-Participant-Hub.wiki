@@ -1,10 +1,24 @@
-This is the GitHub wiki for the JATS for Reuse (JATS4R) group. For more information, see one of:
+Quick links
+-----------
 
-* [JATS4R.org](http://jats4r.org) - Home page
-* GitHub repo [JATS4R/jats4r.github.io](https://github.com/JATS4R/jats4r.github.io) - 
-  The sources for our home page. The README file here has a lot of information of interest 
-  to developers.
+* [JATS4R home page](http://jats4r.org)
 
-See the sidebar for the contents of this wiki.
+
+
+
+
+Tagging examples
+----------------
+
+We are collecting examples of XML markup from participating publishers. The purpose of 
+this collection is to help us identify places where tagging can be problematic, and
+to formulate best practices.
+
+This repo contains XML examples collected from different publishers as well as minimal 
+examples for using thematically related groups of JATS elements (e.g. for permissions, 
+maths, or figures) and serves to elaborate best practices around using these elements.
+
+For more details see the [jats4r.org](http://jats4r.org) or the article,
+[Improving the reusability of JATS](http://www.ncbi.nlm.nih.gov/books/NBK279901/).
 
 
