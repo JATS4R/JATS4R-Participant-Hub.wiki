@@ -56,3 +56,5 @@ list](https://docs.google.com/spreadsheets/d/1wBqpxzCE-42u-pfXWl6Y4_zRKDa8UY4eru
     * Send an email to the
       mailing list, with a pointer to the pull request, and asking for up/down votes and discussion
     * When a quorum of votes has been gathered, merge the pull request
+    * Tag all the relevant repositories with the version.
+
