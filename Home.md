@@ -13,7 +13,7 @@ Quick links
   associated issues.
 * **Subprojects:**
   * [Site redesign](https://github.com/JATS4R/JATS4R-Participant-Hub/wiki/Site-redesign)
-* **[[Workflows]]**
+* **[[Workflows and procedures]]**
 
 Tagging examples
 ----------------
