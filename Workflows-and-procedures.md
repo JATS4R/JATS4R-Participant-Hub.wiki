@@ -1,10 +1,10 @@
 ## Contents
 
-* [High level workflow]()
-* [Detailed procedures]()
-    * [Deploying the website]()
-    * [Starting new topics]()
-    * [Releasing new recommendations]()
+* [High level workflow](#high-level-workflow)
+* [Detailed procedures](#detailed-procedures)
+    * [Deploying the website](#deploying-the-website)
+    * [Starting new topics](#starting-new-topics)
+    * [Releasing new recommendations](#releasing-new-recommendations)
 
 ## High level workflow
 
