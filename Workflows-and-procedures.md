@@ -1,8 +1,10 @@
 ## Contents
 
 * [High level workflow]()
-* [Detailed procedure for new topics]()
-* [Detailed procedure for releasing new recommendations]()
+* [Detailed procedures]()
+    * [Deploying the website]()
+    * [Starting new topics]()
+    * [Releasing new recommendations]()
 
 ## High level workflow
 
@@ -25,8 +27,45 @@ For each element, we will
 We are currently assembling our initial set of areas that we want to focus on, and we will publish those here. 
 
 
-## Detailed procedure for new topics
+## Detailed procedures
 
+### Deploying the website
+
+* You should be working in a matching branch for both `website` and `validator`.
+  Note that everything in `master` is considered deployable; so, first test out your branch.
+
+* From `validator`:
+    * `source bin/setenv.sh`
+    * `source venv/bin/activate`
+    * `bin/clean.sh`
+    * `bin/setup.sh`
+
+* From `website`:
+    * `jekyll serve`; this brings up a server on http://localhost:4000
+    * Open up dev tools in your browser, and, for each page, make sure there are no 404s
+    * Check the home page
+    * Test the topics.html and jats-schemas.html pages
+    * Test the validator
+
+* Do a local, test deploy to ./_site:
+    * `./deploy.sh --baseurl=/path/to/jats4r/website/_site`
+    * Repeat the above tests using HTTP server of the static _site directory
+
+* Create a test "package" and deploy it to jats4r.org:
+    * `rm -rf _site`
+    * `./deploy.sh --baseurl=/_test`
+    * `rsync -e ssh --archive _site/ jats4r:/var/www/jats4r.org/_test`
+    * Test the site at [http://jats4r.org/_test/](http://jats4r.org/_test/)
+
+* Finally, deploy for real:
+    * `rm -rf _site`
+    * `./deploy.sh`
+    * `rsync -e ssh --archive _site/ jats4r:/var/www/jats4r.org`
+    * Test at [http://jats4r.org](http://jats4r.org)
+
+
+
+### Starting new topics
 For each new topic that the group decides to address (see the [prioritization
 list](https://docs.google.com/spreadsheets/d/1wBqpxzCE-42u-pfXWl6Y4_zRKDa8UY4eruumlPg6B6g/edit)):
 
@@ -38,7 +77,7 @@ list](https://docs.google.com/spreadsheets/d/1wBqpxzCE-42u-pfXWl6Y4_zRKDa8UY4eru
 * Create GitHub issues as needed, and invite participation
 
 
-## Detailed procedure for releasing new recommendations
+### Releasing new recommendations
 
 * Through GitHub issues and collaborative editing, get consensus on a set of topics/recommendations
 * When there's a set of recommendations that are a candidate for release:
