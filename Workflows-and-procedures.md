@@ -51,15 +51,19 @@ We are currently assembling our initial set of areas that we want to focus on, a
     * `./deploy.sh --baseurl /path/to/jats4r/website/_site`
     * Repeat the above tests using HTTP server of the static _site directory
 
-* Create a test "package" and deploy it to jats4r.org:
+* Create a test "package" and deploy it to jats4r.org/_test:
     * `rm -rf _site`
     * `./deploy.sh --baseurl /_test`
     * `rsync -e ssh --archive _site/ jats4r:/var/www/jats4r.org/_test`
     * Test the site at [http://jats4r.org/_test/](http://jats4r.org/_test/)
 
-* Finally, deploy for real:
+* Back up the existing site. From the jats4r machine:
+    * `cd /var/www`
+    * `tar cvfz jats4r.org-YYYYMMDD.tgz jats4r.org`
+  
+* Finally, deploy for real. Back on your local machine:
     * `rm -rf _site`
-    * `./deploy.sh`
+    * `./deploy.sh` -- verify that this says "Deploying to ./_site; using BASEURL ''"
     * `rsync -e ssh --archive _site/ jats4r:/var/www/jats4r.org`
     * Test at [http://jats4r.org](http://jats4r.org)
 
